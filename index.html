@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Quiz App</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="quiz-container">
-    <h2 id="question">Question Text</h2>
-    <ul>
-      <li><input type="radio" name="answer" id="a"><label for="a" id="a_text">Option A</label></li>
-      <li><input type="radio" name="answer" id="b"><label for="b" id="b_text">Option B</label></li>
-      <li><input type="radio" name="answer" id="c"><label for="c" id="c_text">Option C</label></li>
-      <li><input type="radio" name="answer" id="d"><label for="d" id="d_text">Option D</label></li>
-    </ul>
-    <button id="submit">Submit</button>
-  </div>
-  <script src="script.js"></script>
+    <header>
+        <h1>My GitHub Portfolio</h1>
+        <p>Live data from my public repositories.</p>
+    </header>
+
+    <main>
+        <section id="repos-section">
+            <h2>Public Repositories</h2>
+            <div id="repos-container" class="repo-grid">
+                <p id="repos-loading">Loading repositories...</p>
+            </div>
+        </section>
+
+        <section id="latest-commit-section">
+            <h2>Latest Commit for [Repo Name]</h2>
+            <div id="commit-container">
+                <p id="commit-loading">Loading latest commit...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
